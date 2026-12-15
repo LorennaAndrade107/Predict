@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+
+# Dados brutos do Banco Central
+data/raw/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Configurações locais do VS Code
+.vscode/
